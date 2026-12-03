@@ -87,10 +87,17 @@ def build_rules_only_clash_config(template_path: Path) -> str:
     template_proxy_groups = copy.deepcopy(template.get("proxy-groups", []))
 
     for group in template_proxy_groups:
+        gtype = str(group.get("type", "")).lower().strip()
         g_proxies = group.get("proxies", [])
         clean_p = [p for p in g_proxies if p not in PRIVATE_NODE_NAMES]
-        if not clean_p:
-            clean_p = ["DIRECT"]
+        if gtype in ["url-test", "load-balance", "fallback"]:
+            clean_p = [p for p in clean_p if p not in ["DIRECT", "REJECT", "GLOBAL"]]
+            if not clean_p:
+                group["type"] = "select"
+                clean_p = ["DIRECT"]
+        else:
+            if not clean_p:
+                clean_p = ["DIRECT"]
         group["proxies"] = clean_p
 
     final_config = {
@@ -184,7 +191,7 @@ def build_merged_clash_config(template_path: Path, crawled_nodes: List[Dict[str,
         existing_group_names.add(global_lb_name)
         global_lb_group = {
             "name": global_lb_name,
-            "type": "load-balance",
+            "type": "load-balance" if all_crawled_proxy_names else "select",
             "strategy": "round-robin",
             "url": "http://www.gstatic.com/generate_204",
             "interval": 300,
@@ -197,7 +204,7 @@ def build_merged_clash_config(template_path: Path, crawled_nodes: List[Dict[str,
         existing_group_names.add(global_auto_name)
         global_auto_group = {
             "name": global_auto_name,
-            "type": "url-test",
+            "type": "url-test" if all_crawled_proxy_names else "select",
             "url": "http://www.gstatic.com/generate_204",
             "interval": 300,
             "proxies": all_crawled_proxy_names if all_crawled_proxy_names else ["DIRECT"]
