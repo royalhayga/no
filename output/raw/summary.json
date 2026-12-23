@@ -1,16 +1,21 @@
 {
   "stage": "Stage 1 - Raw Aggregation",
-  "generated_at": "2026-12-23T04:22:49.698486+00:00",
-  "total_nodes": 739349,
+  "generated_at": "2026-12-23T18:35:09.067513+00:00",
+  "total_nodes": 739735,
   "protocol_breakdown": {
-    "ss": 274871,
-    "hysteria2": 27953,
-    "vmess": 63675,
-    "vless": 292150,
-    "trojan": 80700
+    "vless": 289687,
+    "vmess": 65617,
+    "ss": 276034,
+    "trojan": 80434,
+    "hysteria2": 27963
   },
   "extra": {
     "sources": [
+      {
+        "source": "vpngate",
+        "path": "/home/runner/work/no/no/ref/vpngate",
+        "found_nodes": 0
+      },
       {
         "source": "fanqiang",
         "path": "/home/runner/work/no/no/ref/fanqiang",
@@ -19,16 +24,6 @@
       {
         "source": "sinan",
         "path": "/home/runner/work/no/no/ref/sinan",
-        "found_nodes": 0
-      },
-      {
-        "source": "vpngate",
-        "path": "/home/runner/work/no/no/ref/vpngate",
-        "found_nodes": 0
-      },
-      {
-        "source": "FreeProxies",
-        "path": "/home/runner/work/no/no/ref/FreeProxies",
         "found_nodes": 0
       },
       {
@@ -52,11 +47,6 @@
         "found_nodes": 1
       },
       {
-        "source": "freevpn",
-        "path": "/home/runner/work/no/no/ref/freevpn",
-        "found_nodes": 0
-      },
-      {
         "source": "VPS-dajianjiedian",
         "path": "/home/runner/work/no/no/ref/VPS-dajianjiedian",
         "found_nodes": 0
@@ -67,9 +57,34 @@
         "found_nodes": 0
       },
       {
+        "source": "freevpn",
+        "path": "/home/runner/work/no/no/ref/freevpn",
+        "found_nodes": 0
+      },
+      {
+        "source": "FreeProxies",
+        "path": "/home/runner/work/no/no/ref/FreeProxies",
+        "found_nodes": 0
+      },
+      {
         "source": "toml66l_fanqiang",
         "path": "/home/runner/work/no/no/ref/toml66l_fanqiang",
         "found_nodes": 0
+      },
+      {
+        "source": "FreeSubsCheck",
+        "path": "/home/runner/work/no/no/ref/FreeSubsCheck",
+        "found_nodes": 680
+      },
+      {
+        "source": "proxypool",
+        "path": "/home/runner/work/no/no/ref/proxypool",
+        "found_nodes": 122
+      },
+      {
+        "source": "share-daily_node",
+        "path": "/home/runner/work/no/no/ref/node",
+        "found_nodes": 19
       },
       {
         "source": "jichang",
@@ -77,24 +92,9 @@
         "found_nodes": 0
       },
       {
-        "source": "FreeSubsCheck",
-        "path": "/home/runner/work/no/no/ref/FreeSubsCheck",
-        "found_nodes": 727
-      },
-      {
         "source": "free-vpn-clash-aggregator",
         "path": "/home/runner/work/no/no/ref/free-vpn-clash-aggregator",
         "found_nodes": 495
-      },
-      {
-        "source": "proxypool",
-        "path": "/home/runner/work/no/no/ref/proxypool",
-        "found_nodes": 146
-      },
-      {
-        "source": "share-daily_node",
-        "path": "/home/runner/work/no/no/ref/node",
-        "found_nodes": 58
       },
       {
         "source": "globe-probe",
@@ -114,7 +114,7 @@
       {
         "source": "Free-servers",
         "path": "/home/runner/work/no/no/ref/Free-servers",
-        "found_nodes": 473
+        "found_nodes": 481
       },
       {
         "source": "v2rayfree",
@@ -124,17 +124,17 @@
       {
         "source": "dljdsjq",
         "path": "/home/runner/work/no/no/ref/dljdsjq",
-        "found_nodes": 42626
+        "found_nodes": 42381
+      },
+      {
+        "source": "daily_free_vpn",
+        "path": "/home/runner/work/no/no/ref/daily_free_vpn",
+        "found_nodes": 18570
       },
       {
         "source": "mafly",
         "path": "/home/runner/work/no/no/ref/mafly",
         "found_nodes": 40374
-      },
-      {
-        "source": "daily_free_vpn",
-        "path": "/home/runner/work/no/no/ref/daily_free_vpn",
-        "found_nodes": 22981
       },
       {
         "source": "NiceVPN",
@@ -149,7 +149,7 @@
       {
         "source": "mianfeijiedian",
         "path": "/home/runner/work/no/no/ref/mianfeijiedian",
-        "found_nodes": 401792
+        "found_nodes": 406936
       }
     ]
   }
