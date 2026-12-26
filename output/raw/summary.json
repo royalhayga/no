@@ -1,13 +1,13 @@
 {
   "stage": "Stage 1 - Raw Aggregation",
-  "generated_at": "2026-12-25T18:19:55.671006+00:00",
-  "total_nodes": 749335,
+  "generated_at": "2026-12-26T04:05:24.246397+00:00",
+  "total_nodes": 761178,
   "protocol_breakdown": {
-    "ss": 281100,
-    "vmess": 71801,
-    "vless": 288601,
-    "trojan": 79806,
-    "hysteria2": 28027
+    "vless": 290852,
+    "vmess": 75415,
+    "ss": 286848,
+    "trojan": 79947,
+    "hysteria2": 28116
   },
   "extra": {
     "sources": [
@@ -27,6 +27,11 @@
         "found_nodes": 0
       },
       {
+        "source": "toshare5.github.io",
+        "path": "/home/runner/work/no/no/ref/toshare5.github.io",
+        "found_nodes": 0
+      },
+      {
         "source": "latest_jichang",
         "path": "/home/runner/work/no/no/ref/latest_jichang",
         "found_nodes": 0
@@ -42,16 +47,6 @@
         "found_nodes": 0
       },
       {
-        "source": "toshare5.github.io",
-        "path": "/home/runner/work/no/no/ref/toshare5.github.io",
-        "found_nodes": 0
-      },
-      {
-        "source": "free-nodes-sr",
-        "path": "/home/runner/work/no/no/ref/free-nodes-sr",
-        "found_nodes": 215
-      },
-      {
         "source": "FreeProxies",
         "path": "/home/runner/work/no/no/ref/FreeProxies",
         "found_nodes": 0
@@ -59,11 +54,6 @@
       {
         "source": "fee-based",
         "path": "/home/runner/work/no/no/ref/fee-based",
-        "found_nodes": 0
-      },
-      {
-        "source": "jichang",
-        "path": "/home/runner/work/no/no/ref/jichang",
         "found_nodes": 0
       },
       {
@@ -79,7 +69,22 @@
       {
         "source": "FreeSubsCheck",
         "path": "/home/runner/work/no/no/ref/FreeSubsCheck",
-        "found_nodes": 704
+        "found_nodes": 768
+      },
+      {
+        "source": "free-nodes-sr",
+        "path": "/home/runner/work/no/no/ref/free-nodes-sr",
+        "found_nodes": 215
+      },
+      {
+        "source": "proxypool",
+        "path": "/home/runner/work/no/no/ref/proxypool",
+        "found_nodes": 154
+      },
+      {
+        "source": "jichang",
+        "path": "/home/runner/work/no/no/ref/jichang",
+        "found_nodes": 0
       },
       {
         "source": "free-vpn-clash-aggregator",
@@ -89,12 +94,7 @@
       {
         "source": "share-daily_node",
         "path": "/home/runner/work/no/no/ref/node",
-        "found_nodes": 35
-      },
-      {
-        "source": "proxypool",
-        "path": "/home/runner/work/no/no/ref/proxypool",
-        "found_nodes": 67
+        "found_nodes": 41
       },
       {
         "source": "globe-probe",
@@ -102,24 +102,24 @@
         "found_nodes": 0
       },
       {
-        "source": "AutoScrapeFreeNodes",
-        "path": "/home/runner/work/no/no/ref/AutoScrapeFreeNodes",
-        "found_nodes": 1026
-      },
-      {
         "source": "SubCrawler",
         "path": "/home/runner/work/no/no/ref/SubCrawler",
         "found_nodes": 6
       },
       {
-        "source": "Free-servers",
-        "path": "/home/runner/work/no/no/ref/Free-servers",
-        "found_nodes": 467
+        "source": "AutoScrapeFreeNodes",
+        "path": "/home/runner/work/no/no/ref/AutoScrapeFreeNodes",
+        "found_nodes": 1026
       },
       {
         "source": "dljdsjq",
         "path": "/home/runner/work/no/no/ref/dljdsjq",
-        "found_nodes": 24722
+        "found_nodes": 29755
+      },
+      {
+        "source": "Free-servers",
+        "path": "/home/runner/work/no/no/ref/Free-servers",
+        "found_nodes": 493
       },
       {
         "source": "v2rayfree",
@@ -134,7 +134,7 @@
       {
         "source": "daily_free_vpn",
         "path": "/home/runner/work/no/no/ref/daily_free_vpn",
-        "found_nodes": 21790
+        "found_nodes": 21666
       },
       {
         "source": "NiceVPN",
@@ -144,7 +144,7 @@
       {
         "source": "clashfreenode.com",
         "path": "/home/runner/work/no/no/ref/clashfreenode.com",
-        "found_nodes": 227531
+        "found_nodes": 234282
       },
       {
         "source": "mianfeijiedian",
