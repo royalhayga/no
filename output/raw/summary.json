@@ -1,29 +1,34 @@
 {
   "stage": "Stage 1 - Raw Aggregation",
-  "generated_at": "2026-12-27T03:49:11.811259+00:00",
-  "total_nodes": 781241,
+  "generated_at": "2026-12-27T17:47:52.682687+00:00",
+  "total_nodes": 793226,
   "protocol_breakdown": {
-    "vmess": 78169,
-    "ss": 299304,
-    "vless": 295111,
-    "trojan": 80346,
-    "hysteria2": 28311
+    "vless": 297431,
+    "ss": 306357,
+    "vmess": 80688,
+    "trojan": 80388,
+    "hysteria2": 28362
   },
   "extra": {
     "sources": [
-      {
-        "source": "vpngate",
-        "path": "/home/runner/work/no/no/ref/vpngate",
-        "found_nodes": 0
-      },
       {
         "source": "fanqiang",
         "path": "/home/runner/work/no/no/ref/fanqiang",
         "found_nodes": 0
       },
       {
+        "source": "vpngate",
+        "path": "/home/runner/work/no/no/ref/vpngate",
+        "found_nodes": 0
+      },
+      {
         "source": "sinan",
         "path": "/home/runner/work/no/no/ref/sinan",
+        "found_nodes": 0
+      },
+      {
+        "source": "latest_jichang",
+        "path": "/home/runner/work/no/no/ref/latest_jichang",
         "found_nodes": 0
       },
       {
@@ -37,9 +42,9 @@
         "found_nodes": 0
       },
       {
-        "source": "free-nodes-sr",
-        "path": "/home/runner/work/no/no/ref/free-nodes-sr",
-        "found_nodes": 2
+        "source": "VPS-dajianjiedian",
+        "path": "/home/runner/work/no/no/ref/VPS-dajianjiedian",
+        "found_nodes": 0
       },
       {
         "source": "FreeProxies",
@@ -47,33 +52,18 @@
         "found_nodes": 0
       },
       {
-        "source": "latest_jichang",
-        "path": "/home/runner/work/no/no/ref/latest_jichang",
-        "found_nodes": 0
-      },
-      {
-        "source": "VPS-dajianjiedian",
-        "path": "/home/runner/work/no/no/ref/VPS-dajianjiedian",
-        "found_nodes": 0
-      },
-      {
-        "source": "freevpn",
-        "path": "/home/runner/work/no/no/ref/freevpn",
-        "found_nodes": 0
-      },
-      {
-        "source": "toml66l_fanqiang",
-        "path": "/home/runner/work/no/no/ref/toml66l_fanqiang",
-        "found_nodes": 0
+        "source": "free-nodes-sr",
+        "path": "/home/runner/work/no/no/ref/free-nodes-sr",
+        "found_nodes": 2
       },
       {
         "source": "FreeSubsCheck",
         "path": "/home/runner/work/no/no/ref/FreeSubsCheck",
-        "found_nodes": 771
+        "found_nodes": 709
       },
       {
-        "source": "jichang",
-        "path": "/home/runner/work/no/no/ref/jichang",
+        "source": "freevpn",
+        "path": "/home/runner/work/no/no/ref/freevpn",
         "found_nodes": 0
       },
       {
@@ -82,24 +72,19 @@
         "found_nodes": 0
       },
       {
-        "source": "share-daily_node",
-        "path": "/home/runner/work/no/no/ref/node",
-        "found_nodes": 52
+        "source": "toml66l_fanqiang",
+        "path": "/home/runner/work/no/no/ref/toml66l_fanqiang",
+        "found_nodes": 0
+      },
+      {
+        "source": "jichang",
+        "path": "/home/runner/work/no/no/ref/jichang",
+        "found_nodes": 0
       },
       {
         "source": "proxypool",
         "path": "/home/runner/work/no/no/ref/proxypool",
-        "found_nodes": 177
-      },
-      {
-        "source": "SubCrawler",
-        "path": "/home/runner/work/no/no/ref/SubCrawler",
-        "found_nodes": 6
-      },
-      {
-        "source": "free-vpn-clash-aggregator",
-        "path": "/home/runner/work/no/no/ref/free-vpn-clash-aggregator",
-        "found_nodes": 495
+        "found_nodes": 125
       },
       {
         "source": "globe-probe",
@@ -107,24 +92,39 @@
         "found_nodes": 0
       },
       {
+        "source": "free-vpn-clash-aggregator",
+        "path": "/home/runner/work/no/no/ref/free-vpn-clash-aggregator",
+        "found_nodes": 500
+      },
+      {
+        "source": "share-daily_node",
+        "path": "/home/runner/work/no/no/ref/node",
+        "found_nodes": 54
+      },
+      {
         "source": "AutoScrapeFreeNodes",
         "path": "/home/runner/work/no/no/ref/AutoScrapeFreeNodes",
         "found_nodes": 1026
       },
       {
-        "source": "Free-servers",
-        "path": "/home/runner/work/no/no/ref/Free-servers",
-        "found_nodes": 501
+        "source": "SubCrawler",
+        "path": "/home/runner/work/no/no/ref/SubCrawler",
+        "found_nodes": 6
       },
       {
-        "source": "dljdsjq",
-        "path": "/home/runner/work/no/no/ref/dljdsjq",
-        "found_nodes": 42713
+        "source": "Free-servers",
+        "path": "/home/runner/work/no/no/ref/Free-servers",
+        "found_nodes": 492
       },
       {
         "source": "v2rayfree",
         "path": "/home/runner/work/no/no/ref/v2rayfree",
         "found_nodes": 1759
+      },
+      {
+        "source": "dljdsjq",
+        "path": "/home/runner/work/no/no/ref/dljdsjq",
+        "found_nodes": 46398
       },
       {
         "source": "mafly",
@@ -134,7 +134,7 @@
       {
         "source": "daily_free_vpn",
         "path": "/home/runner/work/no/no/ref/daily_free_vpn",
-        "found_nodes": 22764
+        "found_nodes": 23901
       },
       {
         "source": "NiceVPN",
@@ -144,7 +144,7 @@
       {
         "source": "clashfreenode.com",
         "path": "/home/runner/work/no/no/ref/clashfreenode.com",
-        "found_nodes": 234090
+        "found_nodes": 241369
       },
       {
         "source": "mianfeijiedian",
